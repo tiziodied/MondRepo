@@ -1,0 +1,34 @@
+{
+  "name": "Mond",
+  "description": "Source for mond, a MobileGestalt editor (and more) for iOS 27 betas",
+  "iconURL": "https://raw.githubusercontent.com/rooootdev/mond/refs/heads/main/mond.png",
+  "tintColor": "#3886E5",
+  "featuredApps": [
+    "com.roooot.mond"
+  ],
+  "apps": [
+    {
+      "name": "Mond",
+      "bundleIdentifier": "com.roooot.mond",
+      "developerName": "roooot",
+      "subtitle": "MobileGestalt editor for iOS 27 betas!",
+      "localizedDescription": "MobileGestalt editor for iOS 27 betas!",
+      "iconURL": "https://raw.githubusercontent.com/rooootdev/mond/refs/heads/main/mond.png",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "1",
+          "date": "2026-08-20T20:01:31Z",
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/2.2/mond.ipa",
+          "size": 3385608,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
